@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Portfolio | Designer & Photographer</title>
+    <link rel="stylesheet" href="creative-portfolio.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="portfolio-nav">
+        <div class="logo">Alex Doe.</div>
+        <nav class="desktop-nav">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="mobile-toggle" id="menu-btn">Menu</button>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <a href="#work" class="close-menu">Work</a>
+        <a href="#about" class="close-menu">About</a>
+        <a href="#contact" class="close-menu">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Crafting digital experiences & capturing visual stories.</h1>
+            <p>Based in New York. Available for freelance opportunities worldwide.</p>
+            <a href="#work" class="scroll-down">↓ Explore Work</a>
+        </div>
+    </section>
+
+    <!-- Work/Gallery Section -->
+    <section id="work" class="work-section">
+        <div class="work-grid">
+            <!-- Project 1 -->
+            <div class="work-item">
+                <div class="work-img project-1"></div>
+                <div class="work-info">
+                    <h3>Brand Identity</h3>
+                    <p>Lumina Coffee</p>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="work-item">
+                <div class="work-img project-2"></div>
+                <div class="work-info">
+                    <h3>Editorial Photography</h3>
+                    <p>Vogue Concept</p>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="work-item">
+                <div class="work-img project-3"></div>
+                <div class="work-info">
+                    <h3>Web Design</h3>
+                    <p>Fintech Startup</p>
+                </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="work-item">
+                <div class="work-img project-4"></div>
+                <div class="work-info">
+                    <h3>3D Animation</h3>
+                    <p>Abstract Series</p>
+                </div>
+            </div>
+            
+            <!-- Project 5 -->
+            <div class="work-item">
+                <div class="work-img project-5"></div>
+                <div class="work-info">
+                    <h3>Product Design</h3>
+                    <p>Smart Home App</p>
+                </div>
+            </div>
+
+            <!-- Project 6 -->
+            <div class="work-item">
+                <div class="work-img project-6"></div>
+                <div class="work-info">
+                    <h3>Packaging</h3>
+                    <p>Organic Skincare</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>I believe in design that is not only beautiful, but solves real problems.</h2>
+            <p>With over 5 years of experience in the creative industry, I help brands find their unique voice through strategic design and compelling visuals. When I'm not pushing pixels, you can find me hiking with my camera.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Let's build something great together.</h2>
+            <form id="contact-form" onsubmit="event.preventDefault(); alert('Message sent! I will get back to you soon.');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Tell me about your project" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Alex Doe. All rights reserved. Built with Webee.</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Dribbble</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="creative-portfolio.js"></script>
+</body>
+</html>
